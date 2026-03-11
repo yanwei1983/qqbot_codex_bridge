@@ -1,0 +1,7 @@
+dist/
+sessions/
+node_modules/
+.env
+qqbot_codex_bridge
+tmp_debug_approval.txt
+test.md
